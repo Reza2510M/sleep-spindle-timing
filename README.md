@@ -1,5 +1,14 @@
 # Window Overlap and Candidate Timing in Sleep Spindle Detection
-Reza Mahmoodi | Analysis archive v1.0
+Reza Mahmoodi | Analysis archive v1.0.1
+
+[Public GitHub repository](https://github.com/Reza2510M/sleep-spindle-timing) · [Zenodo archive (all versions)](https://doi.org/10.5281/zenodo.25189864)
+
+Download and extract SleepSpindle_Analysis.zip before running the commands below. Version 1.0.1 adds the project license and repository links. All analysis scripts and numerical outputs are unchanged from version 1.0.0.
+
+## License
+The original project code and its documentation are released under the MIT License (LICENSE). SUMO-derived code retains the upstream MIT notice in SUMO_LICENSE.txt. The source datasets and model weights are distributed by their respective providers under their own terms.
+
+## Check the results
 
 Run python summary.py for the A7 and SUMO results from the supplied aggregate tables. No waveform files are needed for this check. Use python fig.py and python fig2.py for the figures. The original project uses Windows fonts. For other systems, adjust the Times font path in fig.py.
 
