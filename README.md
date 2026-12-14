@@ -1,7 +1,9 @@
 # Window Overlap and Candidate Timing in Sleep Spindle Detection
-Reza Mahmoodi | Analysis archive v1.0.1
+Reza Mahmoodi | Analysis archive v1.0.2
 
 [Public GitHub repository](https://github.com/Reza2510M/sleep-spindle-timing) · [Zenodo archive (all versions)](https://doi.org/10.5281/zenodo.25189864)
+
+Version 1.0.2 adds Review_Checks.zip for the eligible-event means in Table I and the matched-ceiling analysis in Table VII. Extract both archives in one directory and follow README.txt for these checks. The base archive is unchanged.
 
 Download and extract SleepSpindle_Analysis.zip before running the commands below. Version 1.0.1 adds the project license and repository links. All analysis scripts and numerical outputs are unchanged from version 1.0.0.
 
