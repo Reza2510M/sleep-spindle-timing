@@ -1,7 +1,11 @@
 # Window Overlap and Candidate Timing in Sleep Spindle Detection
-Reza Mahmoodi | Analysis archive v1.0.2
+Reza Mahmoodi | Analysis archive v1.0.3
 
-[Public GitHub repository](https://github.com/Reza2510M/sleep-spindle-timing) · [Zenodo archive (all versions)](https://doi.org/10.5281/zenodo.25189864)
+[Public GitHub repository](https://github.com/Reza2510M/sleep-spindle-timing) Â· [Zenodo archive (all versions)](https://doi.org/10.5281/zenodo.25189864)
+
+Version 1.0.3 includes the complete Persian manuscript (PDF and Word) with its original software citation to v1.0.2. The manuscript is a research draft. The two analysis archives and numerical results are unchanged. The MIT license covers the project code. The manuscript is separate from that license.
+
+To reproduce the Persian plots, extract SleepSpindle_Analysis.zip into a clean folder and copy figures_fa.ps1 there. On Windows with B Nazanin and Times New Roman installed, run ./figures_fa.ps1 in PowerShell with Python, NumPy and Pillow available. The output files gain7.png and compare7.png correspond to Figures 1 and 2.
 
 Version 1.0.2 adds Review_Checks.zip for the eligible-event means in Table I and the matched-ceiling analysis in Table VII. Extract both archives in one directory and follow README.txt for these checks. The base archive is unchanged.
 
